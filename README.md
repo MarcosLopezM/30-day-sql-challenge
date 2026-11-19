@@ -17,7 +17,7 @@
 </p>
 
 <!-- PROGRESS-GRID -->
-<p align="center"><sub><b>25 OF 30</b> &nbsp;&middot;&nbsp; <i>tap any tile to start watching</i></sub></p>
+<p align="center"><sub><b>26 OF 30</b> &nbsp;&middot;&nbsp; <i>tap any tile to start watching</i></sub></p>
 
 <table align="center" cellpadding="3" cellspacing="0" border="0">
   <tr>
@@ -50,7 +50,7 @@
     <td align="center" valign="middle"><a href="https://youtu.be/Tz1VzkEzgZM" title="Day 23: Window Functions Part 2"><img src="assets/banners/progress/day-23.svg" width="48" height="48" alt="Day 23"/></a></td>
     <td align="center" valign="middle"><a href="https://github.com/sdw-online/30-Day-SQL-Challenge#curriculum" title="Day 24: SCD Types & MERGE"><img src="assets/banners/progress/day-24.svg" width="48" height="48" alt="Day 24"/></a></td>
     <td align="center" valign="middle"><a href="https://youtu.be/GiEAKsojFX0" title="Day 25: Views & Materialised Views"><img src="assets/banners/progress/day-25.svg" width="48" height="48" alt="Day 25"/></a></td>
-    <td align="center" valign="middle"><a href="https://github.com/sdw-online/30-Day-SQL-Challenge#curriculum" title="Day 26: Functions & Stored Procedures"><img src="assets/banners/progress/day-26.svg" width="48" height="48" alt="Day 26"/></a></td>
+    <td align="center" valign="middle"><a href="https://youtu.be/Ha7UJrhAPto" title="Day 26: Functions & Stored Procedures"><img src="assets/banners/progress/day-26.svg" width="48" height="48" alt="Day 26"/></a></td>
     <td align="center" valign="middle"><a href="https://github.com/sdw-online/30-Day-SQL-Challenge#curriculum" title="Day 27: Triggers"><img src="assets/banners/progress/day-27.svg" width="48" height="48" alt="Day 27"/></a></td>
     <td align="center" valign="middle"><a href="https://github.com/sdw-online/30-Day-SQL-Challenge#curriculum" title="Day 28: Indexes"><img src="assets/banners/progress/day-28.svg" width="48" height="48" alt="Day 28"/></a></td>
     <td align="center" valign="middle"><a href="https://github.com/sdw-online/30-Day-SQL-Challenge#curriculum" title="Day 29: Information Schema"><img src="assets/banners/progress/day-29.svg" width="48" height="48" alt="Day 29"/></a></td>
@@ -263,7 +263,7 @@ answer without opening `solutions.sql`. The remaining days are being written up 
 | 23 | Window Functions Part 2 | Compare current rows to previous ones with LAG, LEAD, and QUALIFY<br><sub><i>Window functions replace 80% of the SQL you used to write.</i></sub> |[Watch](https://youtu.be/Tz1VzkEzgZM)|
 | 24 | SCD Types & MERGE | Track how data changes over time and upsert rows in one statement<br><sub><i>SCD Types & MERGE - the thing most people get wrong.</i></sub> | Coming soon |
 | 25 | Views & Materialised Views | Save queries as reusable objects and pre-compute expensive results<br><sub><i>Views & Materialised Views - the thing most people get wrong.</i></sub> |[Watch](https://youtu.be/GiEAKsojFX0)|
-| 26 | Functions & Stored Procedures | Write reusable functions, then reach for procedures when you need CALL, COMMIT and ROLLBACK<br><sub><i>Functions answer questions. Procedures do the work. Interviewers ask which is which.</i></sub> | Coming soon |
+| 26 | Functions & Stored Procedures | Write reusable functions, then reach for procedures when you need CALL, COMMIT and ROLLBACK<br><sub><i>Functions answer questions. Procedures do the work. Interviewers ask which is which.</i></sub> |[Watch](https://youtu.be/Ha7UJrhAPto)|
 | 27 | Triggers | Run code automatically when a row changes - audit logs and updated_at columns, the PostgreSQL way<br><sub><i>The code that runs when nobody asked it to. Handle with care.</i></sub> | Coming soon |
 | 28 | Indexes | Build indexes, read query plans with EXPLAIN, and make your queries faster<br><sub><i>Lookups separate the spreadsheet person from everyone else.</i></sub> | Coming soon |
 
@@ -457,6 +457,12 @@ Need to set up other tools? These walk you through each one step by step:
 <td align="center" width="33%">
   <a href="https://www.youtube.com/watch?v=GiEAKsojFX0"><img src="https://img.youtube.com/vi/GiEAKsojFX0/hqdefault.jpg" width="220"/></a><br/>
   <sub><b>Day 25 - Views and Materialised Views</b></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+  <a href="https://www.youtube.com/watch?v=Ha7UJrhAPto"><img src="https://img.youtube.com/vi/Ha7UJrhAPto/hqdefault.jpg" width="220"/></a><br/>
+  <sub><b>Day 26 - Functions and Stored Procedures</b></sub>
 </td>
 </tr>
 </table>

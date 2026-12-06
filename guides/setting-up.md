@@ -75,8 +75,8 @@ Create a new PostgreSQL connection in DBeaver witht the following settings:
 - **Password:** The password you set above
 
 <p float="middle">
-  <img src="../assets/guides/day-01/create.db.connection.jpg" width="100" />
-  <img src="../assets/guides/day-01/db.connection.user.password.jpg" width="100" />
+  <img src="../assets/guides/day-01/create.db.connection.jpg" width="59%" />
+  <img src="../assets/guides/day-01/db.connection.user.password.jpg" width="39%" />
 </p>
 
 Next, create and populate the tables by running the

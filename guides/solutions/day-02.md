@@ -79,6 +79,6 @@ There are 9 pending applications.
 SELECT *
 FROM loan_applications
 WHERE
- (credit_score < 650 OR requested_amount > annual_income)
+ (credit_score < 600 OR requested_amount > annual_income)
  AND NOT is_approved;
 ```
